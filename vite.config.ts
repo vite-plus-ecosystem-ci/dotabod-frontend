@@ -5,11 +5,13 @@ import { sentryVitePlugin } from "@sentry/vite-plugin";
 import vinext from "vinext";
 import { defineConfig, lazyPlugins } from "vite-plus";
 
+import oxfmtConfig from "./oxfmt.config.ts";
+
 export default defineConfig({
   staged: {
     "*": "vp check --fix",
   },
-  fmt: {},
+  fmt: oxfmtConfig,
   lint: {
     rules: {
       "vite-plus/prefer-vite-plus-imports": "error",
