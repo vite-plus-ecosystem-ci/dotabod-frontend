@@ -27,9 +27,9 @@ allowBuilds:
 patchedDependencies:
   '@prisma/client@6.19.3': patches/@prisma__client@6.19.3.patch
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
   vitest: 5.1.2
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
   '@vitest/coverage-v8': 5.1.2
 overrides:
   vite@*: 'catalog:'
@@ -55,3 +55,13 @@ minimumReleaseAgeExclude:
   - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac'
   - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac'
   - vite-plus@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  - '@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8'
+  - vite-plus@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
