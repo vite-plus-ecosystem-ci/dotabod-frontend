@@ -29,7 +29,6 @@ vi.mock('swr', () => ({
   }),
 }))
 
-// oxlint-disable-next-line anti-slop/no-module-mocking -- Extend the existing Sentry test seam to distinguish recoverable network failures from reportable exceptions.
 vi.mock(import('@sentry/nextjs'), () => ({
   addBreadcrumb: vi.fn<typeof Sentry.addBreadcrumb>(),
   captureException: vi.fn<typeof Sentry.captureException>(),
