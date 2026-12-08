@@ -1,21 +1,21 @@
 nodeLinker: hoisted
 
 publicHoistPattern:
-  - "*prisma*"
+  - '*prisma*'
 
 # typography's peer expression includes the non-semver token `insiders`;
 # allow the installed stable Tailwind release until upstream corrects it.
 peerDependencyRules:
   allowedVersions:
-    tailwindcss: "4.3.3"
-    vite: "*"
+    tailwindcss: '4.3.3'
+    vite: '*'
   allowAny:
     - vite
 
 allowBuilds:
-  "@prisma/client": true
-  "@prisma/engines": true
-  "@sentry/cli": true
+  '@prisma/client': true
+  '@prisma/engines': true
+  '@sentry/cli': true
   esbuild: true
   lefthook: true
   prisma: true
@@ -23,30 +23,30 @@ allowBuilds:
   workerd: true
 
 patchedDependencies:
-  "@prisma/client@6.19.3": patches/@prisma__client@6.19.3.patch
+  '@prisma/client@6.19.3': patches/@prisma__client@6.19.3.patch
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
   vitest: 5.1.2
   vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
-  "@vitest/coverage-v8": 5.1.2
+  '@vitest/coverage-v8': 5.1.2
 overrides:
-  vite@*: "catalog:"
-  vitest@*: "catalog:"
+  vite@*: 'catalog:'
+  vitest@*: 'catalog:'
 minimumReleaseAgeExclude:
-  - "@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7"
-  - "@yuku-toolchain/darwin-arm64@0.30.1"
-  - "@yuku-toolchain/darwin-x64@0.30.1"
-  - "@yuku-toolchain/linux-arm64@0.30.1"
-  - "@yuku-toolchain/linux-x64@0.30.1"
-  - "@yuku-toolchain/win32-arm64@0.30.1"
-  - "@yuku-toolchain/win32-x64@0.30.1"
+  - '@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@yuku-toolchain/darwin-arm64@0.30.1'
+  - '@yuku-toolchain/darwin-x64@0.30.1'
+  - '@yuku-toolchain/linux-arm64@0.30.1'
+  - '@yuku-toolchain/linux-x64@0.30.1'
+  - '@yuku-toolchain/win32-arm64@0.30.1'
+  - '@yuku-toolchain/win32-x64@0.30.1'
   - vite-plus@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
   - yuku@0.30.1
