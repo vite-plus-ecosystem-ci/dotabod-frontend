@@ -1,23 +1,23 @@
-import { describe, expect, it } from "vite-plus/test";
+import { describe, expect, it } from 'vite-plus/test'
 
-import { matchesCommand } from "../matches-command";
+import { matchesCommand } from '../matches-command'
 
 const command = {
-  alias: ["record"],
-  cmd: "!wl",
-  description: "Your recent matches",
-  title: "Wins and losses",
-};
+  alias: ['record'],
+  cmd: '!wl',
+  description: 'Your recent matches',
+  title: 'Wins and losses',
+}
 
 describe(matchesCommand, () => {
-  it.each([" !WL ", "wl", "record", "!RECORD", "recent", "losses", " "])(
-    "finds a command by %s",
+  it.each([' !WL ', 'wl', 'record', '!RECORD', 'recent', 'losses', ' '])(
+    'finds a command by %s',
     (term) => {
-      expect(matchesCommand(command, term)).toBeTruthy();
+      expect(matchesCommand(command, term)).toBeTruthy()
     },
-  );
+  )
 
-  it("excludes a command with no matching alias", () => {
-    expect(matchesCommand({ ...command, alias: [] }, "!record")).toBeFalsy();
-  });
-});
+  it('excludes a command with no matching alias', () => {
+    expect(matchesCommand({ ...command, alias: [] }, '!record')).toBeFalsy()
+  })
+})
