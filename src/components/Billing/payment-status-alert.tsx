@@ -92,9 +92,12 @@ export const PaymentStatusAlert = () => {
   )
 
   useEffect(() => {
-    if (
-      !(payment === 'processing' && crypto === 'true' && invoice && typeof invoice === 'string')
-    ) {
+    if (!(
+      payment === 'processing' &&
+      crypto === 'true' &&
+      invoice &&
+      typeof invoice === 'string'
+    )) {
       return
     }
 
