@@ -1,25 +1,25 @@
-import { Popover, PopoverButton, PopoverPanel } from "@headlessui/react";
-import { fireEvent, render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vite-plus/test";
+import { Popover, PopoverButton, PopoverPanel } from '@headlessui/react'
+import { fireEvent, render, screen } from '@testing-library/react'
+import { describe, expect, it } from 'vite-plus/test'
 
-import { MobileNavLink } from "../mobile-nav-link";
+import { MobileNavLink } from '../mobile-nav-link'
 
 describe(MobileNavLink, () => {
-  it("closes the mobile menu when navigating to pricing on the same page", () => {
+  it('closes the mobile menu when navigating to pricing on the same page', () => {
     render(
       <Popover>
         <PopoverButton>Menu</PopoverButton>
         <PopoverPanel>
-          <MobileNavLink href="/#pricing">Pricing</MobileNavLink>
+          <MobileNavLink href='/#pricing'>Pricing</MobileNavLink>
         </PopoverPanel>
       </Popover>,
-    );
+    )
 
-    const menu = screen.getByRole("button", { name: "Menu" });
-    fireEvent.click(menu);
-    const link = screen.getByRole("link", { name: "Pricing" });
-    expect(link).toHaveAttribute("href", "/#pricing");
-    fireEvent.click(link);
-    expect(menu).toHaveAttribute("aria-expanded", "false");
-  });
-});
+    const menu = screen.getByRole('button', { name: 'Menu' })
+    fireEvent.click(menu)
+    const link = screen.getByRole('link', { name: 'Pricing' })
+    expect(link).toHaveAttribute('href', '/#pricing')
+    fireEvent.click(link)
+    expect(menu).toHaveAttribute('aria-expanded', 'false')
+  })
+})
